@@ -5,10 +5,10 @@
 :HL["/art/title.png","image"]
 :HL["/art/the-call.jpg","image"]
 :HL["/portraits/sera.jpg","image"]
-:HL["/portraits/air_wizard_f.jpg","image"]
-:HL["/portraits/chaos_warrior_f.jpg","image"]
+:HL["/portraits/air_rogue_m.jpg","image"]
+:HL["/portraits/chaos_wizard_f.jpg","image"]
 :HL["/portraits/death_necromancer_m.jpg","image"]
-:HL["/portraits/order_warrior_f.jpg","image"]
+:HL["/portraits/order_priest_m.jpg","image"]
 :HL["/portraits/water_tidecaller_f.jpg","image"]
 :HL["/art/plague.jpg","image"]
 :HL["/art/husks.jpg","image"]
@@ -21,4 +21,4 @@
 :HL["/portraits/wraith_a.jpg","image"]
 :HL["/art/mark.png","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"ZZdwS8IFBhaPnvO9CuyvT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"X2Z4zQHDvRz42WJVwNRRl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
